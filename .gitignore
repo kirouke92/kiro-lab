@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db*
+*.gz
+*.log
+*.jsonl
+.DS_Store
+.venv/
+private/
+local-*/
+raw/

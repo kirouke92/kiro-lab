@@ -1,0 +1,19 @@
+{
+  "kind": "paper simulation only",
+  "timezone": "Asia/Kuala_Lumpur",
+  "trialNote": "近30天同笔实验 19 笔可比平仓，0 笔未平仓。优选组采用原始反弹，等待样本。训练 0/40，验证 19/20。原组 -8.29，优选 -8.29 USDT。仅作筛选对照。",
+  "sampleTime": "2026-12-25 15:51:00",
+  "lastFullScan": "2026-12-25 15:50:52",
+  "oldestQuoteSeconds": 52,
+  "quotes": 10,
+  "signals": 10,
+  "status": "正常",
+  "net": -5.6315,
+  "closed": -23.1726,
+  "floating": 17.5411,
+  "market": "偏强",
+  "pending": 0,
+  "staleMarks": 0,
+  "missedGain": 47.2723,
+  "avoidedLoss": 70.4449
+}
