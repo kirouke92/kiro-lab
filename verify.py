@@ -62,5 +62,7 @@ def verify_trades():
 
 
 if __name__ == '__main__':
+    from verify_paper import verify_paper
     verify_files()
     verify_trades()
+    verify_paper()
